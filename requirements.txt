@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.50
+lxml
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
